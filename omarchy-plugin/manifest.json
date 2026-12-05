@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.stov.holdmic",
+  "name": "HoldMic",
+  "version": "1.0.0",
+  "author": "HoldMic contributors",
+  "description": "Push-to-talk microphone state and controls in the Omarchy bar",
+  "license": "MIT",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "HoldMic",
+    "description": "Microphone state, shortcuts and quick controls",
+    "category": "Audio",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
